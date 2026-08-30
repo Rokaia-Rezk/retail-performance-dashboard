@@ -76,6 +76,22 @@ Total Sales = SUMX(Fact_Sales, Fact_Sales[quantity] * RELATED(Dim_Products[produ
 
 ---
 
+## 📸 معاينة الداشبورد (Screenshots / Preview)
+
+*صور مصغّرة من أهم صفحات الداشبورد — لو حابة تضيفي GIF متحرك يوضح شكل الصفحات والتفاعل، حطيه هنا كمان.*
+
+| Home | Main Figures & Financials |
+|---|---|
+| ![Home Page](screenshots/home.jpg) | ![Main Figures](screenshots/main-figures.jpg) |
+
+| Customer Insights | Product & Brand Insights |
+|---|---|
+| ![Customer Insights](screenshots/customer-insights.jpg) | ![Product & Brand Insights](screenshots/product-brand.jpg) |
+
+> استبدلي المسارات أعلاه بالصور الفعلية جوه فولدر `screenshots/` في الريبو.
+
+---
+
 ## 5) أهم التحديات التقنية اللي اتحلت
 
 | التحدي | السبب الجذري | الحل |
@@ -89,6 +105,14 @@ Total Sales = SUMX(Fact_Sales, Fact_Sales[quantity] * RELATED(Dim_Products[produ
 
 ## 6) الأدوات المستخدمة
 Power Query (M) · Power BI Desktop (DAX, Data Modeling, Report Design) · Bing Maps Geocoding · Custom JSON Theme Design
+
+---
+
+## 🚀 إزاي تشغل المشروع؟
+
+1. حمّلي ملف Power BI **`Rokaa.pbix`** وافتحيه.
+2. تأكدي من وجود ملفات البيانات داخل فولدر **`/data`** وإن الهيكلة سليمة (نفس أسماء وترتيب الملفات المستخدمة وقت البناء).
+3. استمتعي باستكشاف التقرير ورؤى الأداء!
 
 ---
 
