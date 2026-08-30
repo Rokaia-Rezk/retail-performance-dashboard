@@ -78,8 +78,7 @@ Total Sales = SUMX(Fact_Sales, Fact_Sales[quantity] * RELATED(Dim_Products[produ
 
 ## 📸 معاينة الداشبورد (Screenshots / Preview)
 
-*صور مصغّرة من أهم صفحات الداشبورد — لو حابة تضيفي GIF متحرك يوضح شكل الصفحات والتفاعل، حطيه هنا كمان.*
-
+*صور مصغّرة من  صفحات الداشبورد
 | Home | Main Figures & Financials |
 |---|---|
 | ![Home Page](screenshots/home.jpg) | ![Main Figures](screenshots/main-figures.jpg) |
@@ -88,7 +87,6 @@ Total Sales = SUMX(Fact_Sales, Fact_Sales[quantity] * RELATED(Dim_Products[produ
 |---|---|
 | ![Customer Insights](screenshots/customer-insights.jpg) | ![Product & Brand Insights](screenshots/product-brand.jpg) |
 
-> استبدلي المسارات أعلاه بالصور الفعلية جوه فولدر `screenshots/` في الريبو.
 
 ---
 
