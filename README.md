@@ -1,5 +1,12 @@
 # Retail Performance Dashboard — توثيق المشروع الكامل
 
+**Summary (English):** A Power BI report on 1997–1998 retail transactions: 1.76M in sales and 1.05M profit (59.7% margin) across 270K transactions, with customer and product views. The data model, Power Query cleaning steps and DAX measures are documented below in Arabic. Note: the sales files are named `Sales 2017` / `Sales 2018`, but the transactions inside are dated 1997–1998.
+
+| Home | Main figures |
+|---|---|
+| ![Home](screenshots/home.jpg) | ![Main figures](screenshots/main-figures.jpg) |
+
+
 **البراند:** Rokaia Rezk | **نوع البيانات:** بيانات مبيعات تجزئة تاريخية (1997–1998) | **نوع التحليل:** وصفي (Descriptive Analysis)
 
 ---
